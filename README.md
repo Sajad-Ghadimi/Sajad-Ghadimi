@@ -37,12 +37,6 @@ class Sajad:
 
 </details>
 
-## GITHUB ANALYTICS
-
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sajad-ghadimi15&bg_color=090909&color=FF4545&line=9B111E&point=FFFFFF&area=true&hide_border=true" alt="GitHub activity graph" />
-</div>
-
 ## CONTRIBUTION SYSTEM
 
 <div align="center">
