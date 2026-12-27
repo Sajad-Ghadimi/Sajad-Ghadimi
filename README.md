@@ -2,10 +2,6 @@
 <a id="top"></a>
 
 <div align="center">
-  <img width="100%" src="assets/sajad-banner.svg?v=6779bf4" alt="Sajad Ghadimi — red and black developer banner" />
-</div>
-
-<div align="center">
 
 [![Focus](https://img.shields.io/badge/FOCUS-PYTHON-181818?style=for-the-badge&logo=python&logoColor=FF4545)](#learning)
 [![Status](https://img.shields.io/badge/STATUS-LEARNING-8B0000?style=for-the-badge&logo=github&logoColor=white)](#about-me)
