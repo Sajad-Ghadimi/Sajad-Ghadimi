@@ -43,21 +43,4 @@ class Sajad:
   <img width="100%" src="https://raw.githubusercontent.com/sajad-ghadimi15/sajad-ghadimi15/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution snake" />
 </div>
 
-## CONNECT
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GITHUB-FOLLOW-181818?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sajad-ghadimi15)
-[![Instagram](https://img.shields.io/badge/INSTAGRAM-FOLLOW-9B111E?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/sajad_ghadimi15)
-[![Discord](https://img.shields.io/badge/DISCORD-CONNECT-181818?style=for-the-badge&logo=discord&logoColor=FF4545)](https://discord.com/users/1572347269691478117)
-[![Reddit](https://img.shields.io/badge/REDDIT-FIND%20ME-9B111E?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/user/sajad_ghadimi15/)
-
-**LEARN. PRACTICE. BUILD. REPEAT.**
-
-*Just getting started — one project at a time.*
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:FF2525,45:700000,100:050505" alt="Red and black footer" />
-
-</div>
-
-<p align="right"><a href="#top">⬆ BACK TO TOP</a></p>
