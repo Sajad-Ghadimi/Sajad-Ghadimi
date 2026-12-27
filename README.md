@@ -72,9 +72,6 @@ class Sajad:
 
 <div align="center">
   <img width="100%" src="https://raw.githubusercontent.com/sajad-ghadimi15/sajad-ghadimi15/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution snake" />
-  <br/><br/>
-  <br/>
-  <img width="49%" src="profile-3d-contrib/profile-night-view.svg" alt="3D contribution night view" />
 </div>
 
 ## CONNECT
