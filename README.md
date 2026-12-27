@@ -1,18 +1,6 @@
 <!-- PROFILE README | Black & Red Edition -->
 <a id="top"></a>
 
-<div align="center">
-
-[![Focus](https://img.shields.io/badge/FOCUS-PYTHON-181818?style=for-the-badge&logo=python&logoColor=FF4545)](#learning)
-[![Status](https://img.shields.io/badge/STATUS-LEARNING-8B0000?style=for-the-badge&logo=github&logoColor=white)](#about-me)
-[![Location](https://img.shields.io/badge/BASED-IN%20IRAN-181818?style=for-the-badge&logo=googlemaps&logoColor=FF4545)](#about-me)
-
-[![Followers](https://img.shields.io/github/followers/sajad-ghadimi15?label=FOLLOWERS&style=for-the-badge&color=9B111E&labelColor=090909&logo=github)](https://github.com/sajad-ghadimi15?tab=followers)
-[![Stars](https://img.shields.io/github/stars/sajad-ghadimi15?affiliations=OWNER&label=STARS&style=for-the-badge&color=9B111E&labelColor=090909&logo=github)](https://github.com/sajad-ghadimi15?tab=repositories)
-<img src="https://komarev.com/ghpvc/?username=sajad-ghadimi15&label=PROFILE%20VIEWS&color=9B111E&style=for-the-badge" alt="Profile views" />
-
-</div>
-
 ---
 
 ## 👨‍💻 ABOUT ME
@@ -48,13 +36,6 @@ class Sajad:
 ```
 
 </details>
-
-## LEARNING
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,git,github,vscode&theme=dark" alt="Python, Git, GitHub and VS Code" />
-</div>
-
 
 ## GITHUB ANALYTICS
 
