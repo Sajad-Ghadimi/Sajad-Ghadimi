@@ -19,24 +19,6 @@
 
 ⚡ **My mindset:** Stay curious, keep learning, build things, and never stop improving!
 
-<details>
-<summary><b>Developer ID // Python edition</b></summary>
-
-```python
-class Sajad:
-    name = "Sajad Ghadimi"
-    role = "Student | Aspiring Software Developer"
-    location = "Iran"
-
-    interests = ["Programming", "Software Development"]
-    currently_learning = ["Python", "Git", "GitHub"]
-
-    mindset = "Learn by building"
-    long_term_goal = "Create useful software"
-```
-
-</details>
-
 ## CONTRIBUTION SYSTEM
 
 <div align="center">
