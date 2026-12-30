@@ -7,6 +7,8 @@
 
 👋 Hi, I'm **Sajad Ghadimi** — a student from **🇮🇷 Iran** with a growing passion for **💻 software development**.
 
+🎂 **Born in 2012**
+
 🧠 I enjoy discovering how things work, solving problems, exploring new ideas, and turning them into something useful.  
 🐍 Right now, I'm building my foundations in **Python** and improving step by step through practice, experiments, and small projects.
 
