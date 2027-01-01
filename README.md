@@ -24,5 +24,3 @@
 <div align="center">
   <img width="100%" src="https://raw.githubusercontent.com/sajad-ghadimi15/sajad-ghadimi15/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution snake" />
 </div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:FF2525,45:700000,100:050505" alt="Red and black footer" />
