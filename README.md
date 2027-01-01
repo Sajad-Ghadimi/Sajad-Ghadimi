@@ -21,6 +21,3 @@
 
 ⚡ **My mindset:** Stay curious, keep learning, build things, and never stop improving!
 
-<div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/sajad-ghadimi15/sajad-ghadimi15/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution snake" />
-</div>
